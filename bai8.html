@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 8</title>
+</head>
+
+<body>
+    <div id="demo">
+        <p id="p1">This is a paragraph. P1</p>
+        <p id="p2">This is another paragraph. P2</p>
+</div>
+
+    <form id="registerForm">
+    <input type="text" id="firstname" value="A"/>
+    <input type="text" id="lastname" value="Nguyễn Văn"/>
+    <button type="submit">Đăng ký</button>
+
+    </form>
+    <script>
+            document.getElementById("registerForm").addEventListener("submit", function (event) {
+            event.preventDefault(); // ngăn reload trang
+            let firstname = document.getElementById("firstname").value;
+            let lastname = document.getElementById("lastname").value;
+            alert("Tên: " + lastname + " " + firstname);
+        });
+
+        var parent = document.getElementById("demo");
+        var childP1 = document.getAnimations("p1");
+        parent.removeChild(childP1);
+
+    </script>
+</body>
+
+</html>
