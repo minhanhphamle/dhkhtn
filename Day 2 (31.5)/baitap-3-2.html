@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài tập 3-2</title>
+    <style>
+        .login-form {
+            width: 500px;
+            margin: auto;
+            padding: 20px;
+        }
+        #username, #password, #login {
+            width: 90%;
+            margin-bottom: 10px;
+        }
+        #login {
+            background-color: green;
+            color: white;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Login Form</h1>
+    <div class="login-form">
+        <center><img src="./avatar-circle.png" alt="Avatar" width="200px"></center>
+         <form>
+            <p>Username</p>
+            <input type="text" id="username" placeholder="Username" required>
+
+            <p>Password</p>
+            <input type="password" id="password" placeholder="Password" required>
+
+            <input type="submit" id="login" value="Login">
+        </form>
+    </div>  
+</body>
+</html>

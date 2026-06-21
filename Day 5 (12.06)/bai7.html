@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Học onclick JS</title>
+</head>
+<body>
+    <input type="text" id="ten">
+
+    <button onclick="hello()">Thực hiện event onclick</button>
+
+    <p id="hello"></p>
+
+    <script>
+        function hello() {
+            let name = document.getElementById("ten").value;
+            document.getElementById("hello").innerHTML = 'Hello' + name;
+            alert('Hello '  +  name)
+        }
+
+        function myAge(){
+            return 38; //tuổi tui
+        }
+        function yourAge(yourBirthYear){
+            return 2026 - yourBirthYear; //trả kết quả
+        }
+        let x = myAge() + yourAge(1990);
+        let y = yourAge(myAge());
+        console.log("x = " + x)
+        console.log("y = " + y)
+
+        let name = "Anh";
+        function showName() {
+            console.log(name);
+            // showName();
+        }
+        console.log("Hello")
+        showName();
+        
+        function test(){
+            let age = 20;
+            console.log(age);
+        }
+        // test();
+        // console.log(age);
+        //let không chạy được ở đây
+</script>
+</body>
+</html>

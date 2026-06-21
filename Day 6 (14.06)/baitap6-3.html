@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Máy tính bằng JavaScript</title>
+</head>
+<body>
+    <h3>Máy tính</h3>
+
+    <label>Nhập số A</label>
+    <input type="number" id="a"><br><br>
+
+    <label>Nhập số B</label>
+    <input type="number" id="b"><br><br>
+
+    <button onclick="cong()">Cộng</button>
+    <button onclick="tru()">Trừ</button>
+    <button onclick="nhan()">Nhân</button>
+    <button onclick="chia()">Chia</button>
+
+    <p id = "ketqua"> Kết quả là: </p>
+
+    <script>
+        function layGiaTri() {
+            var a = Number(document.getElementById("a").value);
+            var b = Number(document.getElementById("b").value);
+            return {a, b}
+        }
+
+        function cong() {
+            let data = layGiaTri()
+            document.getElementById("ketqua").innerHTML = "Kết quả là: " + (data.a + data.b);
+        }
+
+        function tru() {
+            let data = layGiaTri()
+            document.getElementById("ketqua").innerHTML = "Kết quả là: " + (data.a - data.b);
+        }
+
+        function nhan() {
+            let data = layGiaTri()
+            document.getElementById("ketqua").innerHTML = "Kết quả là: " + (data.a * data.b);
+        }
+
+        function chia() {
+        let data = layGiaTri();
+
+        if (data.b == 0) {
+            document.getElementById("ketqua").innerHTML ="Không thể chia cho 0";
+        } else {
+            document.getElementById("ketqua").innerHTML ="Kết quả là: " + (data.a / data.b);
+        }
+    }
+
+    </script>
+</body>
+</html>

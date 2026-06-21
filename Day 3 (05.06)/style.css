@@ -1,0 +1,18 @@
+.div2{
+            color:red;
+            border: 7px double rgba(100, 100, 100, 1);
+            border-radius: 9px;
+        }
+        .div a {
+            font-size: 18px;
+            text-decoration: double;
+            color: #000;
+        }
+        .div2 a:hover {
+            color: red;
+        }
+        .div2 p:hover{
+            color: green;
+        }
+
+        

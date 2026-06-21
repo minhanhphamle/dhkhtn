@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danh sách sản phẩm JS</title>
+</head>
+<body>
+    <h3>Danh sách sản phẩm</h3>
+        <select onchange="sapXepSanPham(this.value)">
+                <option value="asc">Tăng dần</option>
+                <option value="desc">Giảm dần</option>
+        </select>
+
+        <ul id="danhsach"></ul>
+
+        <script>
+            //danh sách sản phẩm
+            var sanPham = [
+                {ten: "Laptop" , gia : 1500},
+                {ten: "Chuột" , gia : 200},
+                {ten: "Bàn phím" , gia : 500},
+                {ten: "Tai nghe" , gia : 800},
+            ]
+
+            var hienThi = () => {
+                var html = "";
+                sanPham.forEach(sp => {
+                    html += "<li>" + sp.ten + " - " + sp.gia + "</li>";
+                })
+
+                document. getElementById("danhsach").innerHTML = html;
+            }
+
+            hienThi (); //Hiển thị lần đầu
+            
+            var sapXepSanPham = (kieu) => {
+                if (kieu == "asc") {
+                    sanPham.sort((a,b) => a.gia - b.gia)
+                } else {
+                    sanPham.sort((a,b) => b.gia - a.gia)
+                }
+
+                hienThi(); // Vẽ lại danh sách
+            }
+
+        </script>
+
+</body>
+</html>

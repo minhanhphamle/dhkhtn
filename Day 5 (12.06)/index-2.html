@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // == : so sánh giá trị
+        // === : vừa so sánh giá trị vừa so sánh kiểu dữ liệu
+
+        var a = 1;
+        var b = 0;
+        var c ='0';
+
+        if(b == 0){
+            console.log("Không thể chia cho 0");
+        } else {
+            var result = a / b;
+            console.log("Kết quả: " + result);
+        }
+
+        //// b là số 0 (Number)
+        // c là chữ '0' (String - nằm trong dấu nháy)
+        if (b == c) {
+            console.log(true)
+        } else {
+            console.log(false)
+        }
+        //Sau khi ép kiểu, số 0 so với số 0 thì rõ ràng là bằng nhau. Do đó nó trả về true.
+
+        if (b === c) {
+            console.log(true)
+        } else {
+            console.log(false)
+        }
+        //Toán tử === được gọi là "So sánh nghiêm ngặt". Toán tử này cực kỳ kỹ tính, nó đặt ra 2 điều kiện: Phải cùng kiểu dữ liệu VÀ Cùng giá trị thì mới chịu.
+        // Ở đây, b là kiểu Số (Number), còn c là kiểu Chuỗi (String). Vì khác kiểu dữ liệu, trả về false ngay lập tức mà không cần xét tiếp giá trị.
+
+        //Kết quả trả về là false
+        //Cả a và b đều là kiểu Số (cùng kiểu dữ liệu rồi).
+        // Nhưng giá trị của a là 1, còn b là 0. Vì 1 không thể bằng 0 nên kết quả trả về là false.
+        if (a === b) {
+            console.log(true)
+        } else {
+            console.log(false)
+        }
+
+        language = 'cn'
+        switch (language) {
+            case 'en':
+                console.log("Đây là tiếng Anh");
+                break;
+            case 'kr':
+                console.log("Đây là tiếng Hàn");
+                break;
+            case 'jp':
+                console.log("Đây là tiếng Nhật");
+                break;
+            default:
+                console.log("Đây là tiếng Việt");
+                break;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+header{
+    background-color: #333; /*Màu nền*/
+    color: white; /*Màu chữ*/
+}
+nav{
+    background-color: #555; /*Màu nền*/
+    color: white; /*Màu chữ*/
+}
+main{
+    background-color: #f2f2f2; /*Màu nền*/
+    color: black; /*Màu chữ*/
+    font-size: 20px;
+}
+article{
+    background-color: #333; /*Màu nền*/
+    color: white; /*Màu chữ*/
+    font-size: 10px;
+}
+aside{
+    background-color: #ddd; /*Màu nền*/
+    color: black; /*Màu chữ*/
+}
+footer{
+    background-color: #222; /*Màu nền*/
+    color: white; /*Màu chữ*/
+}

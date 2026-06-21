@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đồng bộ - Bất đồng bộ</title>
+</head>
+<body>
+    <script>
+        // Đồng bộ
+        console.log("Đồng bộ")
+        console.log("Task 1");
+        console.log("Task 2");
+        console.log("Task 3");
+        console.log("Task 4");
+
+        //Bất đồng bộ
+        console.log("Bất đồng bộ")
+        console.log("Task 1");
+        setTimeout(function() {
+            console.log("Task 2");
+        }, 2000); //2000ms
+        console.log("Task 3");
+        setTimeout(function() {
+            console.log("Task 5");
+        }, 2000);
+        console.log("Task 4");
+
+        function greet(name, callback) {
+            console.log("Xin chào " + name);
+            callback(name);
+        }
+        function sayBye(name) {
+            console.log("Tạm biệt " + name + "!");
+        }
+        greet("An", sayBye);
+
+        console.log("1. Đi vào quán gọi nước.");
+
+
+        // Hàm setTimeout là Async, hàm mũi tên bên trong chính là Callback
+        setTimeout(() => {
+        console.log("3. Cà phê xong rồi! Ra lấy nước thôi.");
+        }, 3000); // 3000 mili-giây = 3 giây
+
+        console.log("2. Ra ghế ngồi lướt Facebook.");
+
+        // Kết quả màn hình sẽ in ra theo thứ tự:
+        // 1. Đi vào quán gọi nước.
+        // 2. Ra ghế ngồi lướt Facebook. (Chạy ngay lập tức, không đợi 3 giây)
+        // 3. Cà phê xong rồi! Ra lấy nước thôi. (In ra sau cùng khi đủ 3 giây)
+
+        function nganHang (callback) {
+            console.log("Lấy số thứ tự...");
+            setTimeout(function(){
+                console.log("Đến lượt bạn!");
+                callback();
+            }, 3000);
+        }
+        function khachHang() {
+            console.log("Khách hàng vào giao dịch");
+        }
+        nganHang (khachHang);
+
+    </script>
+</body>
+</html>

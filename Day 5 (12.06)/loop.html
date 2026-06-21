@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loop (for)</title>
+</head>
+<body>
+    <script>
+        var n = 5;
+        var sum = 0;
+        var i = 1;
+        while (i <= n){ //điều kiện lăp
+            sum = sum + i;
+            i++;
+        }
+        console.log("Tổng = " + sum);
+        //Kết quả in ra màn hình: Tổng = 15
+
+        //STRING
+        let cars = []; //tạo mảng rỗng
+        cars[0] = "Honda"; //gán giá trị
+        cars[1] = "Ford";
+        cars[2] = "BMW";
+
+        console.log("cars = " + cars);
+        console.log("cars[0] = " + cars[0]);
+        console.log("cars[1] = " + cars[1]);
+        console.log("cars[2] = " + cars[2]);
+
+        let bike = ["Honda","Yamaha"];
+        console.log("bike = " + bike);
+
+        //ARRAY
+        var arr = ["Banana","Orange","Apple","Mango"]
+        var reversed = [];
+        // for (let i = 3; i >= 0; i--) { 
+        // reversed.push(arr[i]);
+        // }
+
+        console.log(arr);       // Mặc định vẫn giữ nguyên: ["Banana", "Orange", "Apple", "Mango"]        
+        reversed = arr.reverse();
+        console.log(reversed);  // Mảng đã đảo ngược: ["Mango", "Apple", "Orange", "Banana"]
+    
+            //var arr = ["Banana", "Orange", "Apple", "Mango"];
+
+            // Dùng dấu [...arr] để tạo ra một bản sao hoàn toàn mới, rồi mới đảo ngược bản sao đó
+            // var reversed = [...arr].reverse(); 
+
+            // console.log("Mảng gốc arr:", arr);
+            // console.log("Mảng đảo ngược reversed:", reversed);
+
+
+    </script>
+
+    <!-- 2. Giải thích từng dòng lệnh
+    var n = 5;: Tạo một biến n và gán giá trị bằng 5 (đây là giới hạn trên của phép cộng).
+    var sum = 0;: Tạo một biến sum (tổng) ban đầu bằng 0 để chứa kết quả tích lũy.
+    for (let i = 1; i <= n; i++): Đây là bộ điều khiển vòng lặp:
+        let i = 1: Bắt đầu đếm từ số 1.
+        i <= n: Điều kiện để tiếp tục chạy là i phải nhỏ hơn hoặc bằng 5.
+        i++: Sau mỗi lượt lặp, tăng i lên 1 đơn vị (như ta đã học ở câu hỏi đầu tiên).
+        sum += i;: Cách viết tắt của sum = sum + i. Nghĩa là lấy giá trị sum hiện tại cộng thêm số i mới, rồi lưu đè lại vào sum.
+
+        Từng bước máy chạy (Dễ hình dung)
+        Vòng lặp sẽ chạy tổng cộng 5 lần tương ứng với i từ 1 đến 5:
+        Lần 1 (\(i = 1\)): sum = 0 + 1 = 1
+        Lần 2 (\(i = 2\)): sum = 1 + 2 = 3
+        Lần 3 (\(i = 3\)): sum = 3 + 3 = 6
+        Lần 4 (\(i = 4\)): sum = 6 + 4 = 10
+        Lần 5 (\(i = 5\)): sum = 10 + 5 = 1
+        5Sau đó \(i\) tăng lên 6, điều kiện 6 <= 5 sai nên vòng lặp dừng lại. -->
+
+
+    </body>
+</html>

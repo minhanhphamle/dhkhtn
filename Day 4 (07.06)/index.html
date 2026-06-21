@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesson 5</title>
+    <style>
+        .container {
+            width: 100%;
+            background-color: gainsboro;
+        }
+        .container p{
+            color: blue;
+        }
+        @media screen and (max-width: 782px) {
+            .container p {color: red;}
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <p>This text will be blue on larger screens and red on smaller screens</p>
+        <img src="assets/dummy800.png" width="50%">
+    </div>
+</body>
+</html>

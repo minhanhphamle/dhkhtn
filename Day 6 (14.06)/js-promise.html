@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var promise = new Promise(function(resolve, reject) {
+            var age = 18;
+
+            if (age >= 18) {
+                resolve("Trên 18 tuổi được uống rượu bia");
+            } else {
+                reject("Dưới 18 tuổi không được uống rượu bia");
+            }
+        });
+
+        promise.then(function(result) {
+            console.log(result); //Xử lý
+        })
+        .catch(function(error) {
+            console.log(error);
+        });
+    </script>
+</body>
+</html>

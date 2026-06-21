@@ -1,0 +1,43 @@
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.box-grid {
+    color: white;
+    /* 1. Giảm padding để có không gian cho ảnh */
+    padding: 20px; 
+    text-align: center;
+    font-size: 20px;
+    border: 6px outset rgba(209, 186, 186, 1);
+    border-radius: 9px;
+}
+
+/* 3. Bắt buộc ảnh co giãn theo kích thước của khung grid */
+.box-grid img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+
+}
+.employee {
+    padding: 40px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+.emp {
+    padding: 40px;
+    box-shadow: 5px 0px rgba (o,0,0,0.3);
+    border: 3px solid rgba(209,186,186,1);
+    border-radius: 9px;
+}
+.emp img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+
+}

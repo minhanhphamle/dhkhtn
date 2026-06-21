@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="style" href="style-flex.css">
+    <style>
+        img {
+            float: right;
+            margin-left: 15px;
+            width: 200px;
+            height: 200px;
+        }
+        .box-static {
+            position: static;
+            width: 100px;
+            border: 1px solid #000;
+        }
+        .box-relative {
+            position: relative;
+            width: 30px;
+            top: 80px;
+            left: 80%
+        }
+        .scroll-top {
+            width: 100%;
+            height: auto;
+        }
+        /* .menu {
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%;
+            background: black;
+            color: white;
+        } */
+        nav {
+            position: sticky;
+            top: 30px;
+            background-color: green;
+            border: 2px solid #4CAF50;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        Trang chủ | Tin tức | Liên hệ
+    </nav>
+
+    <div class="menu">
+         Trang chủ | Tin tức | Liên hệ
+
+    </div>
+    <h2>CSS float: right</h2>
+    <p>In this example, the image will float to the right in the div, and the text will wrap around the image.</p>
+
+    <div>
+    <img src="pineapple.jpg" alt="Pineapple" width="300" height="300">
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus imperdiet, nulla et dictum interdum, nisi lorem egestas odio, vitae scelerisque enim ligula venenatis dolor. Maecenas nisl est, ultrices nec congue eget, auctor vitae massa. Fusce luctus vestibulum augue ut aliquet. Mauris ante ligula, facilisis sed ornare eu, lobortis in odio. Praesent convallis urna a lacus interdum ut hendrerit risus congue. Nunc sagittis dictum nisi, sed ullamcorper ipsum dignissim ac. In at libero sed nunc venenatis imperdiet sed ornare turpis. Donec vitae dui eget tellus gravida venenatis. Integer fringilla congue eros non fermentum. Sed dapibus pulvinar nibh tempor porta. Cras ac leo purus. Mauris quis diam velit.
+    </div>
+    
+    <h2>Position</h2>
+    <div class="box-static">Box static</div>
+    <div class="box-relative"><img src="./rabbit.png" class="scroll-top" alt="logo"></div>
+</body>
+</html>
